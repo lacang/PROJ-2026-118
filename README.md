@@ -2,7 +2,7 @@
 
 一个只为睡前用的中文电台 PWA。点一下就开始放，设个定时自己淡出，然后把手机扣在床头。
 
-线上：https://lacang.github.io/sleep-radio/
+线上：https://lacang.github.io/PROJ-2026-118/
 
 ## 现在有什么
 
